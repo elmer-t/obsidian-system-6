@@ -227,6 +227,15 @@ body {
   --graph-line: rgba(var(--s6-ink-rgb), 0.35);
   --graph-text: var(--s6-ink);
 
+  --metadata-property-radius: 0;
+  --metadata-property-radius-hover: 0;
+  --metadata-property-radius-focus: 0;
+  --metadata-property-background-hover: transparent;
+  --metadata-property-box-shadow-hover: none;
+  --metadata-property-box-shadow-focus: 0 0 0 1px var(--s6-ink);
+  --metadata-label-background-active: transparent;
+  --metadata-input-background-active: transparent;
+
   --scrollbar-bg: transparent;
   --scrollbar-thumb-bg: var(--s6-paper);
   --scrollbar-active-thumb-bg: var(--s6-paper);
@@ -500,6 +509,13 @@ select:focus,
 .dropdown:focus {
   box-shadow: none;
   outline: 1px solid var(--s6-ink);
+}
+
+/* Property rows draw their own frame, so their fields don't need one */
+.metadata-property input,
+.metadata-property textarea {
+  border: none;
+  outline: none;
 }
 
 /* Checkboxes (tasks and settings): square box, X when checked */
